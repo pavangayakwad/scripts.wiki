@@ -1,4 +1,4 @@
-**Install Samba **
+**Install Samba**
 
 `sudo apt-get install samba`
 
