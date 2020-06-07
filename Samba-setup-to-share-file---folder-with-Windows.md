@@ -1,0 +1,31 @@
+**Install Samba **
+
+`sudo apt-get install samba`
+
+**Set samba password**
+
+`sudo smbpasswd -a $USER`
+
+**Opens samba file**
+
+`sudo nano /etc/samba/smb.conf`
+
+
+**Add as show in the bottom of the smb.conf file**
+
+
+`[<share_name>]`
+
+`path = /home/<user_name>/<folder_name>`
+
+`available = yes`
+
+`valid users = <user_name>`
+
+`read only = no`
+
+`browsable = yes`
+
+`public = yes`
+
+`writable = yes`
