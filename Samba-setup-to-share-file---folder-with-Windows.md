@@ -6,7 +6,7 @@
 
 `sudo smbpasswd -a $USER`
 
-**Opens samba file**
+**mark a folder samba config file to share on network/LAN**
 
 `sudo nano /etc/samba/smb.conf`
 
