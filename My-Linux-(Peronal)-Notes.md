@@ -1,0 +1,2 @@
+### Install Arch Linux with Gnome, following link worked for me!
+https://www.fosslinux.com/7117/how-to-install-arch-linux-complete-guide.htm
