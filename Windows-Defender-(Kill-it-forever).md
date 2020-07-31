@@ -1,4 +1,4 @@
-### Want to kill the windows defender on Windows 10 for ever?
+### Want to kill the windows defender on Windows 10 forever?
 
 Rename these files to something else
 
