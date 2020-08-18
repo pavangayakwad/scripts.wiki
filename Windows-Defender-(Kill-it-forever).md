@@ -8,5 +8,12 @@ Rename following files to something else.
 
 **C:\Windows\System32\SecurityHealthSystray.exe**
 
+For disabling Windows notification about inactivity of Defender
+
+**C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.2007.8-0\MsMpEng.exe**
+
+**C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.2007.8-0\MpCmdRun.exe**
+
+**C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.2007.8-0\ConfigSecurityPolicy.exe**
 
 That's it!
