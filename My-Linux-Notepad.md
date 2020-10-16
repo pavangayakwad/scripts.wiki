@@ -30,5 +30,5 @@ To check status of qemu after restart
 `sudo apt-get purge --auto-remove qemu-kvm`
 
 
-# If the network don't work
+# If the network fail to work
 https://blog.programster.org/kvm-missing-default-network
