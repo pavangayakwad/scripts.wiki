@@ -5,14 +5,17 @@
 `COPY package.json ./`
 
 `RUN npm install`
+
 `RUN npm install -g react-scripts`
 
 `ADD src ./src`
+
 `ADD public ./public`
 
 `CMD ["npm", "start"]`
 
 `FROM nginx:latest`
+
 `COPY ./build /usr/share/nginx/html`
 
 
