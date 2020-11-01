@@ -8,6 +8,19 @@ qemu-system-x86_64 -hda ubu-hdd.qcow2 -m 1G -net nic,model=virtio -net user -cdr
 
 [[Source](https://dev.to/whaleshark271/using-qemu-on-windows-10-home-edition-4062)]
 
+
+### Debian don't know about sudo ###
+
+Run following commands to fix it.
+
+1. Login as root `su -`
+
+2. install sudo `apt install sudo -y`
+
+3. assign yourself to sudo group / or become sudoer `usermod -aG sudo pavan(username)`
+
+4. logout completely and login or restart the machine.
+
 ### Forward port from host to guest
 
 [https://serverfault.com/questions/704294/qemu-multiple-port-forwarding](https://serverfault.com/questions/704294/qemu-multiple-port-forwarding)
