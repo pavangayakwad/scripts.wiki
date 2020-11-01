@@ -35,6 +35,7 @@ Run following commands to fix it.
 
 `mysql -u root -e "flush privileges;"`
 
+Then to to `/etc/mysql/mysql.conf.d/` and edit the `mysqld.cnf` file, change the `bind-address` from `127.0.0.1` to `0.0.0.0`
 
 ### MS SQL Server Cmd tools install problem fix ###
 
