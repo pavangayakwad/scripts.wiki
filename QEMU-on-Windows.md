@@ -21,3 +21,18 @@ qemu-system-x86_64 -hda ubu-hdd.qcow2 -m 1G -net nic,model=virtio -net user -cdr
 `mysql -u root -e "grant all privileges on *.* to 'root'@'_gateway' with grant option;"`
 
 `mysql -u root -e "flush privileges;"`
+
+
+### MS SQL Server Cmd tools install problem fix ###
+
+`wget http://archive.ubuntu.com/ubuntu/pool/main/g/glibc/multiarch-support_2.27-3ubuntu1.3_amd64.deb`
+
+`sudo apt-get install ./multiarch-support_2.27-3ubuntu1.3_amd64.deb`
+
+Follow this to install driver
+
+https://docs.microsoft.com/en-us/sql/connect/odbc/linux-mac/installing-the-microsoft-odbc-driver-for-sql-server?view=sql-server-ver15
+
+and then Follow the actual documentation to install SqlCmd
+
+https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-ubuntu?view=sql-server-ver15
