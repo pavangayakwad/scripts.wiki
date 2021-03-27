@@ -7,3 +7,11 @@
 [Samba setup](https://github.com/pavangayakwad/scripts/wiki/Samba-setup-to-share-file---folder-with-Windows)
 
 [Disable Windows Defender Forever!](https://github.com/pavangayakwad/scripts/wiki/Windows-Defender-(Kill-it-forever))
+
+[Mongo DB User Security Settings and Public Access](https://github.com/pavangayakwad/scripts/wiki/Mongo-DB-User-Security-Settings-and-Public-Access)
+
+[Linux NVIDIA driver corrupt or new install](https://github.com/pavangayakwad/scripts/wiki/Linux---NVIDIA-driver-corrupt-or-new-install)
+
+[React App Docker hosting](https://github.com/pavangayakwad/scripts/wiki/React-App-Docker-hosting)
+
+[My Linux Notepad](https://github.com/pavangayakwad/scripts/wiki/My-Linux-Notepad)
