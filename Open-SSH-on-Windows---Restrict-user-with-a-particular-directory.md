@@ -10,3 +10,5 @@ Match User <windows_login_user_name>
 	AllowTcpForwarding no
 	ForceCommand sftp-server.exe
 ```
+
+NOTE: All user name should be lower case.
