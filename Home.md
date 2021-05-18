@@ -15,3 +15,5 @@
 [React App Docker hosting](https://github.com/pavangayakwad/scripts/wiki/React-App-Docker-hosting)
 
 [My Linux Notepad](https://github.com/pavangayakwad/scripts/wiki/My-Linux-Notepad)
+
+[OpenSSH on Windows : Restrict user by a folder](https://github.com/pavangayakwad/scripts/wiki/Open-SSH-on-Windows---Restrict-user-with-a-particular-directory)
