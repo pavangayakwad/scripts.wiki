@@ -36,3 +36,7 @@ https://blog.programster.org/kvm-missing-default-network
 
 ## Setting up tomcat9 with tomcat9-admin
 https://github.com/RevatureGentry/DemoPipelineExample
+
+
+##Super good stuff: Restore GRUB when Windows installation removes it!
+https://askubuntu.com/questions/83771/recovering-grub-after-installing-windows-7
