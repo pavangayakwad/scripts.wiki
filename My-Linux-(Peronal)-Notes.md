@@ -6,3 +6,5 @@ https://www.fosslinux.com/7117/how-to-install-arch-linux-complete-guide.htm
 
 > sudo journalctl --vacuum-size=2G
 
+### linux yaru theme build and dev
+https://github.com/ubuntu/yaru/blob/master/CONTRIBUTING.md
