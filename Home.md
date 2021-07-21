@@ -1,6 +1,4 @@
-[Best Linux RDP Client](https://github.com/pavangayakwad/scripts/wiki/My-Linux-Notepad) 
-
-[QEMU - KVM](https://github.com/pavangayakwad/scripts/wiki/My-Linux-Notepad#kvm---qemu)
+[The Bests for Linux](https://github.com/pavangayakwad/scripts/blob/master/linux-good-stuffs.md) 
 
 [rtl8723de Wifi Driver Setup](https://github.com/pavangayakwad/scripts/wiki/rtl8723de---wifi-driver-fix)
 
@@ -13,7 +11,5 @@
 [Linux NVIDIA driver corrupt or new install](https://github.com/pavangayakwad/scripts/wiki/Linux---NVIDIA-driver-corrupt-or-new-install)
 
 [React App Docker hosting](https://github.com/pavangayakwad/scripts/wiki/React-App-Docker-hosting)
-
-[My Linux Notepad](https://github.com/pavangayakwad/scripts/wiki/My-Linux-Notepad)
 
 [OpenSSH on Windows : Restrict user by a folder](https://github.com/pavangayakwad/scripts/wiki/Open-SSH-on-Windows---Restrict-user-with-a-particular-directory)
