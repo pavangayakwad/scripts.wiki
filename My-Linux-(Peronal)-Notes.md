@@ -14,3 +14,6 @@ https://github.com/ubuntu/yaru/blob/master/CONTRIBUTING.md
 
 ### Want to set inter medium?
 `gsettings set org.gnome.desktop.interface font-name 'Inter Medium, 11'`
+
+### ALT + F2 is not working then!
+`killall -3 gnome-shell`
