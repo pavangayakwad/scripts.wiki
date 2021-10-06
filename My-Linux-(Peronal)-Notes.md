@@ -17,3 +17,10 @@ https://github.com/ubuntu/yaru/blob/master/CONTRIBUTING.md
 
 ### ALT + F2 is not working then!
 `killall -3 gnome-shell`
+
+### EOF in Windows vs Linux
+Windows always uses `CRLF` as EOF in text files whereas Linux `LF`
+
+So fix this in git
+
+`git config --global core.autocrlf true`
