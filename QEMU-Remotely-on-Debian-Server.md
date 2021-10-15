@@ -1,0 +1,20 @@
+### Server Side
+
+Log on to Debian server and install qemu and utils.
+
+`sudo apt-get install --no-install-recommends qemu-system libvirt-clients libvirt-daemon-system`
+
+and for `qemu-img` to work, install the utils
+
+`sudo apt-get install qemu-utils`
+
+After the installation make sure to add user to libvirtd group. 
+
+### Client Side
+1. Client should connect to remote without asking credentials, to do so, setup a SSH public-private key authentication. 
+
+Follow this guide: https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-1604
+
+2. Get more things to do with QEMU on server, virt-manager on client
+https://fabianlee.org/2019/02/16/kvm-virt-manager-to-connect-to-a-remote-console-using-qemussh/
+
