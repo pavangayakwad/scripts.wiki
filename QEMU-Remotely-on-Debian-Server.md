@@ -8,7 +8,9 @@ and for `qemu-img` to work, install the utils
 
 `sudo apt-get install qemu-utils`
 
-After the installation make sure to add user to libvirtd group. 
+After the installation make sure to add user to libvirtd group
+
+Change /etc/libvirt/qemu.conf to make user as root.
 
 ### Client Side
 1. Client should connect to remote without asking credentials, to do so, setup a SSH public-private key authentication. 
