@@ -24,3 +24,9 @@ Windows always uses `CRLF` as EOF in text files whereas Linux `LF`
 So fix this in git
 
 `git config --global core.autocrlf true`
+
+### Windows and Linux Dual Boot: Time Problem
+
+Solve it by running this: 
+
+`timedatectl set-local-rtc 1`
