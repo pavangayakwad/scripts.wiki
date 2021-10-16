@@ -30,3 +30,17 @@ So fix this in git
 Solve it by running this: 
 
 `timedatectl set-local-rtc 1`
+
+## Replace File with Dolphin, cmd with Konsole
+
+1. First install `Konsole` and then `Dolphin`, because only then dolphin will be able to recognize konsole for its 'open in terminal' kind of commands.
+
+2. To make dolphin as default file manager, open file `/usr/share/applications/defaults.list` and modify line
+
+`inode/directory=org.gnome.nautilus.desktop`
+
+to 
+
+`inode/directory=org.kde.dolphin.desktop`
+
+All .desktop icons should either be present in `/usr/share/applications` or `/home/<user_name>/.local/share/`
