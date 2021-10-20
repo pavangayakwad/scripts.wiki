@@ -44,3 +44,7 @@ to
 `inode/directory=org.kde.dolphin.desktop`
 
 All .desktop icons should either be present in `/usr/share/applications` or `/home/<user_name>/.local/share/`
+
+### Dolphin : user preference config file location
+
+When UI don't work, tweak this file directly: `/home/pavan/.local/share/user-places.xbel`
