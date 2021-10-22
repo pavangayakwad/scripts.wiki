@@ -24,6 +24,6 @@ https://fabianlee.org/2019/02/16/kvm-virt-manager-to-connect-to-a-remote-console
 `sudo apt install qemu qemu-kvm bridge-utils  virt-manager libvirt-daemon-system libvirt-clients`
 
 After the installation,  
-Make normal `user` a root user by changing `/etc/libvirt/qemu.conf`. Just uncomment line where `user` and `group` assigned as `root`
+Make normal `user` a root user by changing `/etc/libvirt/qemu.conf`. Just uncomment line where `user` and `group` assigned as `root`. Finally, **Restart** of computer is required.
 
 
