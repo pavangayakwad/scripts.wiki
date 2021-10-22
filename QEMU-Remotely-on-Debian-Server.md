@@ -20,3 +20,10 @@ Follow this guide: https://www.digitalocean.com/community/tutorials/how-to-set-u
 2. Get more things to do with QEMU on server, virt-manager on client
 https://fabianlee.org/2019/02/16/kvm-virt-manager-to-connect-to-a-remote-console-using-qemussh/
 
+### Setup on Desktop machine
+`sudo apt install qemu qemu-kvm bridge-utils  virt-manager libvirt-daemon-system libvirt-clients`
+
+After the installation,  
+Make normal `user` a root user by changing `/etc/libvirt/qemu.conf`. Just uncomment line where `user` and `group` assigned as `root`
+
+
