@@ -5,9 +5,12 @@
 https://www.fosslinux.com/7117/how-to-install-arch-linux-complete-guide.htm
 
 ### Clean up journal
-> du -hs /var/log/journal
+`du -hs /var/log/journal`
 
-> sudo journalctl --vacuum-size=2G
+`sudo journalctl --vacuum-size=2G`
+
+### Clean up snapd cache
+`sudo rm /var/lib/snapd/cache/*`
 
 ### linux yaru theme build and dev
 https://github.com/ubuntu/yaru/blob/master/CONTRIBUTING.md
