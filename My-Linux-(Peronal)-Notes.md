@@ -51,3 +51,7 @@ All .desktop icons should either be present in `/usr/share/applications` or `/ho
 ### Dolphin : user preference config file location
 
 When UI don't work, tweak this file directly: `/home/pavan/.local/share/user-places.xbel`
+
+### xfreerdp install
+
+`sudo apt-get install freerdp2-x11`
