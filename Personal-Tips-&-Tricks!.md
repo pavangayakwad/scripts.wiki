@@ -1,3 +1,3 @@
 ### Close VS Code side bar with esc
 
-https://github.com/microsoft/vscode/issues/10952#issuecomment-634004051
+https://marketplace.visualstudio.com/items?itemName=DominicVonk.auto-toggle-sidebar
