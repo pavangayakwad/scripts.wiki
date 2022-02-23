@@ -22,3 +22,11 @@ That's it!
 ## Determine which port blocked by PID
 
 `netstat -ano | find "8080"`
+
+## Rest port blocking and get your work done
+
+`net stop winnat`
+
+`docker start <container_name>` or do your stuff
+
+`net start winnat`
