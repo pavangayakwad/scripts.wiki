@@ -17,3 +17,7 @@ For disabling Windows notification about inactivity of Defender
 **C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.2007.8-0\ConfigSecurityPolicy.exe**
 
 That's it!
+
+
+##Determine which port blocked by PID
+`netstat -ano | find "8080"`
