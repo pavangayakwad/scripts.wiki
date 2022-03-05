@@ -1,3 +1,4 @@
+## General
 It is common to miss or corrupt NVIDIA driver on linux specially when you play-around with kernel installations. Here is the fix!
 
 `sudo ubuntu-drivers autoinstall`
@@ -6,6 +7,9 @@ It is common to miss or corrupt NVIDIA driver on linux specially when you play-a
 
 `sudo reboot`
 
-And for OpenSUSE here is the working resource:
+## OpenSUSE 
 
 https://en.opensuse.org/SDB:NVIDIA_the_hard_way
+
+## Debian
+https://wiki.debian.org/NvidiaGraphicsDrivers#Version_470.103.01-2
