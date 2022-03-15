@@ -60,7 +60,7 @@ When UI don't work, tweak this file directly: `/home/pavan/.local/share/user-pla
 
 1. Unmount the drive using "Disks" UI app.
 
-2. `sudo ntfsfix /dev/sda1` <sda1> here should be drive name from /dev folder.
+2. `sudo ntfsfix /dev/sda1` here _sda1_ should be drive name from /dev folder.
 
 3. Remount the drive using GUI app.
 
