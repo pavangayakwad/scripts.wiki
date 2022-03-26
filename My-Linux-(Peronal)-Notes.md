@@ -64,3 +64,6 @@ When UI don't work, tweak this file directly: `/home/pavan/.local/share/user-pla
 
 3. Remount the drive using GUI app.
 
+### Tilix in Context menu
+
+`sudo apt install python3-nautilus`
