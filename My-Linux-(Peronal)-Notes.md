@@ -67,3 +67,9 @@ When UI don't work, tweak this file directly: `/home/pavan/.local/share/user-pla
 ### Tilix in Context menu
 
 `sudo apt install python3-nautilus`
+
+### New File Context menu in File Explorer
+
+![image](https://user-images.githubusercontent.com/1834890/160259900-049779be-47a1-4840-885a-8d06df4d7af3.png)
+
+
