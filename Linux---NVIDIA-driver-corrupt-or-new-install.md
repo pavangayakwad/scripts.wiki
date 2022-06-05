@@ -1,4 +1,4 @@
-## General
+## Ubuntu
 It is common to miss or corrupt NVIDIA driver on linux specially when you play-around with kernel installations. Here is the fix!
 
 `sudo ubuntu-drivers autoinstall`
