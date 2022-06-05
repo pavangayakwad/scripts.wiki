@@ -17,4 +17,7 @@ https://wiki.debian.org/NvidiaGraphicsDrivers#Version_470.103.01-2
 ## Fedora
 https://www.if-not-true-then-false.com/2015/fedora-nvidia-guide/
 https://itsfoss.com/install-nvidia-drivers-fedora/
+
+## NixOS
+https://nixos.wiki/wiki/Nvidia
 https://ask.fedoraproject.org/t/installing-nvidia-drivers-on-fedora-34/14071
