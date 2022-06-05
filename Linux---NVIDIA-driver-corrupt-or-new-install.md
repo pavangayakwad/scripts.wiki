@@ -13,3 +13,6 @@ https://en.opensuse.org/SDB:NVIDIA_the_hard_way
 
 ## Debian
 https://wiki.debian.org/NvidiaGraphicsDrivers#Version_470.103.01-2
+
+## Fedora
+https://www.if-not-true-then-false.com/2015/fedora-nvidia-guide/
