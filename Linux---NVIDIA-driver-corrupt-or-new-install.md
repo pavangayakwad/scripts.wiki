@@ -21,3 +21,13 @@ https://itsfoss.com/install-nvidia-drivers-fedora/
 ## NixOS
 https://nixos.wiki/wiki/Nvidia
 https://ask.fedoraproject.org/t/installing-nvidia-drivers-on-fedora-34/14071
+
+## KDE Neon
+`sudo apt update && sudo apt dist-upgrade`
+
+`sudo add-apt-repository ppa:graphics-drivers/ppa`
+
+`ubuntu-drivers devices`
+
+`sudo ubuntu-drivers autoinstall`
+
