@@ -72,4 +72,20 @@ When UI don't work, tweak this file directly: `/home/pavan/.local/share/user-pla
 
 ![image](https://user-images.githubusercontent.com/1834890/160259900-049779be-47a1-4840-885a-8d06df4d7af3.png)
 
+##KDE Touch pad tap to click is not working
+
+Go to location `/usr/share/X11/xorg.conf.d/` look for file `40-libinput.conf` or create one if not found.
+
+Paste below code in the code, save and restart the system.
+```
+Section "InputClass"
+
+        Identifier "libinput touchpad catchall"
+        MatchIsTouchpad "on"
+        Option "Tapping" "True"
+        MatchDevicePath "/dev/input/event*"
+        Driver "libinput"
+EndSection
+```
+
 
