@@ -3,6 +3,8 @@ It is common to miss or corrupt NVIDIA driver on linux specially when you play-a
 
 `sudo ubuntu-drivers autoinstall`
 
+know which device and driver is available: `sudo ubuntu-drivers devices`
+
 `sudo apt install nvidia-driver-465`
 
 `sudo reboot`
