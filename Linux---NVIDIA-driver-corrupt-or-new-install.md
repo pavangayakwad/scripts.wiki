@@ -17,8 +17,12 @@ https://en.opensuse.org/SDB:NVIDIA_the_hard_way
 https://wiki.debian.org/NvidiaGraphicsDrivers#Version_470.103.01-2
 
 ## Fedora
-https://www.if-not-true-then-false.com/2015/fedora-nvidia-guide/
+https://www.linuxcapable.com/how-to-install-nvidia-drivers-on-fedora-36-linux/
+
 https://itsfoss.com/install-nvidia-drivers-fedora/
+
+https://www.if-not-true-then-false.com/2015/fedora-nvidia-guide/
+
 
 ## NixOS
 https://nixos.wiki/wiki/Nvidia
