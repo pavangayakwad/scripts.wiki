@@ -87,5 +87,6 @@ Section "InputClass"
         Driver "libinput"
 EndSection
 ```
-
+# Advanced GNOME shell configurator
+https://extensions.gnome.org/extension/4254/shell-configurator/
 
