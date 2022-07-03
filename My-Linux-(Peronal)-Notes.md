@@ -72,7 +72,7 @@ When UI don't work, tweak this file directly: `/home/pavan/.local/share/user-pla
 
 ![image](https://user-images.githubusercontent.com/1834890/160259900-049779be-47a1-4840-885a-8d06df4d7af3.png)
 
-##KDE Touch pad tap to click is not working
+### KDE Touch pad tap to click is not working
 
 Go to location `/usr/share/X11/xorg.conf.d/` look for file `40-libinput.conf` or create one if not found.
 
@@ -87,10 +87,10 @@ Section "InputClass"
         Driver "libinput"
 EndSection
 ```
-# Advanced GNOME shell configurator
+### Advanced GNOME shell configurator
 https://extensions.gnome.org/extension/4254/shell-configurator/
 
-# Pop_OS wifi is connected but unable to browse the internet
+### Pop_OS wifi is connected but unable to browse the internet
 * Open the file from `/run/resolvconf/resolv.conf` copy-and-paste the nameserver line to `/etc/resolv.conf`
 * `sudo systemctl restart NetworkManager`
 
