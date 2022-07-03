@@ -90,3 +90,7 @@ EndSection
 # Advanced GNOME shell configurator
 https://extensions.gnome.org/extension/4254/shell-configurator/
 
+# Pop_OS wifi is connected but unable to browse the internet
+* Open the file from `/run/resolvconf/resolv.conf` copy-and-paste the nameserver line to `/etc/resolv.conf`
+* `sudo systemctl restart NetworkManager`
+
