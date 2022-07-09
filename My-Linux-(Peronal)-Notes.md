@@ -94,3 +94,5 @@ https://extensions.gnome.org/extension/4254/shell-configurator/
 * Open the file from `/run/resolvconf/resolv.conf` copy-and-paste the nameserver line to `/etc/resolv.conf`
 * `sudo systemctl restart NetworkManager`
 
+### Fedora speed-up dnf download speed.
+Edit `sudo nano /etc/dnf/dnf.conf` and add following lines `fastestmirror=on` and `max_parallel_downloads=10` one below the other.
