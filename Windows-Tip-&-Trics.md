@@ -42,3 +42,6 @@ Bypass TPM and SecureBoot when installing Windows 11 on unsupported hardware:
 `"BypassTPMCheck"=dword:00000001`
 
 `"BypassSecureBootCheck"=dword:00000001`
+
+## Hyper-v Guest - Host networking
+https://www.brentozar.com/archive/2017/06/hyper-v-getting-host-guest-connected/
