@@ -23,6 +23,20 @@ https://itsfoss.com/install-nvidia-drivers-fedora/
 
 https://www.if-not-true-then-false.com/2015/fedora-nvidia-guide/
 
+## Silverblue
+1. Download and install Fusion repos from here: https://rpmfusion.org/Configuration, remember "systemctl reboot" after every package setup. This is must to take effect.
+
+2. Run these commands,
+
+`sudo rpm-ostree install akmod-nvidia xorg-x11-drv-nvidia`
+
+`sudo rpm-ostree install akmod-nvidia xorg-x11-drv-nvidia-cuda` #optional if using nvidia-smi or cuda
+
+`sudo rpm-ostree kargs --append=rd.driver.blacklist=nouveau --append=modprobe.blacklist=nouveau --append=nvidia-drm.modeset=1` # this might not be needed at some point when silverblue will support the standard way to specify this.
+
+
+3. More info: https://nudesystems.com/how-to-install-nvidia-drivers-in-fedora-silverblue/ and https://rpmfusion.org/Howto/NVIDIA?highlight=%28%5CbCategoryHowto%5Cb%29#Silverblue
+
 
 ## NixOS
 https://nixos.wiki/wiki/Nvidia
