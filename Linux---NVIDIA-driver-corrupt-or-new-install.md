@@ -35,7 +35,10 @@ https://www.if-not-true-then-false.com/2015/fedora-nvidia-guide/
 `sudo rpm-ostree kargs --append=rd.driver.blacklist=nouveau --append=modprobe.blacklist=nouveau --append=nvidia-drm.modeset=1` # this might not be needed at some point when silverblue will support the standard way to specify this.
 
 
-3. More info: https://nudesystems.com/how-to-install-nvidia-drivers-in-fedora-silverblue/ and https://rpmfusion.org/Howto/NVIDIA?highlight=%28%5CbCategoryHowto%5Cb%29#Silverblue
+3. More info: 
+* https://github.com/p1u3o/tidbits#nvidia
+* https://nudesystems.com/how-to-install-nvidia-drivers-in-fedora-silverblue/ and 
+* https://rpmfusion.org/Howto/NVIDIA?highlight=%28%5CbCategoryHowto%5Cb%29#Silverblue
 
 
 ## NixOS
