@@ -96,3 +96,8 @@ https://extensions.gnome.org/extension/4254/shell-configurator/
 
 ### Fedora speed-up dnf download speed.
 Edit `sudo nano /etc/dnf/dnf.conf` and add following lines `fastestmirror=on` and `max_parallel_downloads=10` one below the other.
+
+### QEMU Windows guest accessing Linux host files (No bridge required)
+- Add another NIC card in VM machine config and make it a "user" mode.
+![image](https://user-images.githubusercontent.com/1834890/187652204-b481658b-45ae-4758-8513-bb7b8bb18a2f.png)
+
