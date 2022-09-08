@@ -29,3 +29,8 @@
 `public = yes`
 
 `writable = yes`
+
+
+# QEMU (LINUX HOST & GUEST) File share
+
+https://ostechnix.com/setup-a-shared-folder-between-kvm-host-and-guest/
