@@ -34,3 +34,7 @@
 # QEMU (LINUX HOST & GUEST) File share
 
 https://ostechnix.com/setup-a-shared-folder-between-kvm-host-and-guest/
+
+### Fstab update: (ONLY THIS WORKED FOR ME)
+
+`/target_directory_value_from_virt_manager   /folder_guest_os   9p  trans=virtio,rw,_netdev 0   0`
