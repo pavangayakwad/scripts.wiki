@@ -39,3 +39,17 @@ https://ostechnix.com/setup-a-shared-folder-between-kvm-host-and-guest/
 
 `/target_directory_value_from_virt_manager   /folder_guest_os   9p  trans=virtio,rw,_netdev 0   0`
 (https://superuser.com/questions/502205/libvirt-9p-kvm-mount-in-fstab-fails-to-mount-at-boot-time)
+
+
+### Sonic NetExtender doesn't work on linux, Fix it!
+- Put below code in a script, make it runable `chmod +x route-fix.sh` 
+- After connecting to VPN throug NetExtender, run this script.
+
+```
+#!/bin/bash
+IP=$(ifconfig ppp0 | grep inet | cut -d: -f2 |awk '{print $2}') #IP assigned post connected to ppp0 VPN
+echo $IP  #echos ppp0 IP
+route del -net 0.0.0.0 gw $IP dev ppp0 
+route add -net 172.16.0.0 gw $IP netmask 255.255.0.0 dev ppp0 #add static route
+route add -net 192.168.0.0 gw $IP netmask 255.255.0.0 dev ppp0
+```
