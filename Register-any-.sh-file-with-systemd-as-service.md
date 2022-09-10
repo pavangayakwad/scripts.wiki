@@ -17,6 +17,8 @@ WantedBy=default.target
 
 ```
 
-3. Register service: `systemctl --user enable vpn-connect.service`
+3. Save this file here: `/home/pavan/.config/systemd/user/`
 
-4. Start the service: `systemctl --user start vpn-connect.service`
+4. Register service: `systemctl --user enable vpn-connect.service`
+
+5. Start the service: `systemctl --user start vpn-connect.service`
