@@ -17,7 +17,9 @@ WantedBy=default.target
 
 ```
 
-3. Save this file here: `/home/pavan/.config/systemd/user/`
+3.1. Save this file here: `/home/pavan/.config/systemd/user/`
+
+3.2. If you want system-wide service the place the file in here: `/etc/systemd/system`
 
 4. Register service: `systemctl --user enable vpn-connect.service`
 
