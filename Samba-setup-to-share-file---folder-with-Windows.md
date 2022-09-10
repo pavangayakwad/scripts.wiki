@@ -38,8 +38,21 @@ https://ostechnix.com/setup-a-shared-folder-between-kvm-host-and-guest/
 ### Fstab update: (ONLY THIS WORKED FOR ME)
 
 `/target_directory_value_from_virt_manager   /folder_guest_os   9p  trans=virtio,rw,_netdev 0   0`
-(https://superuser.com/questions/502205/libvirt-9p-kvm-mount-in-fstab-fails-to-mount-at-boot-time)
 
+
+(https://superuser.com/questions/502205/libvirt-9p-kvm-mount-in-fstab-fails-to-mount-at-boot-time)
+For Ubuntu based machines Added to 
+
+`/etc/initramfs-tools/modules`
+
+```
+9p
+9pnet
+9pnet_virtio
+```
+Then:
+
+`sudo update-initramfs -u`
 
 ### Sonic NetExtender doesn't work on linux, Fix it!
 - Put below code in a script, make it runable `chmod +x route-fix.sh` 
