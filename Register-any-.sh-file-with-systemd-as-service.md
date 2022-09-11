@@ -24,3 +24,7 @@ WantedBy=default.target
 4. Register service: `systemctl --user enable vpn-connect.service`
 
 5. Start the service: `systemctl --user start vpn-connect.service`
+
+
+### Oneshot service
+https://www.redhat.com/sysadmin/systemd-oneshot-service
