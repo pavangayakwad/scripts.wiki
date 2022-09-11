@@ -28,3 +28,6 @@ WantedBy=default.target
 
 ### Oneshot service
 https://www.redhat.com/sysadmin/systemd-oneshot-service
+
+### Chain services one-after-the other
+https://unix.stackexchange.com/questions/126009/cause-a-script-to-execute-after-networking-has-started
