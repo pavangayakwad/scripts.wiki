@@ -66,3 +66,10 @@ route del -net 0.0.0.0 gw $IP dev ppp0
 route add -net 172.16.0.0 gw $IP netmask 255.255.0.0 dev ppp0 #add static route
 route add -net 192.168.0.0 gw $IP netmask 255.255.0.0 dev ppp0
 ```
+
+
+## Mount a Windows share to a local linux folder
+
+`sudo mount.cifs //<dest_machine_ip>/<shared_folder> /home/pavan/Apps/shared_folder -o "username=user,password=xyz"`
+
+if `mount.cifs` refuse to work, install the supporting util `sudo apt install cifs-utils`
