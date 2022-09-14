@@ -13,6 +13,8 @@ know which device and driver is available: `sudo ubuntu-drivers devices`
 
 https://en.opensuse.org/SDB:NVIDIA_the_hard_way
 
+https://www.if-not-true-then-false.com/2022/opensuse-nvidia-guide/
+
 ## Debian
 https://wiki.debian.org/NvidiaGraphicsDrivers#Version_470.103.01-2
 
