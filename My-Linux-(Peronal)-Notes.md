@@ -101,3 +101,5 @@ Edit `sudo nano /etc/dnf/dnf.conf` and add following lines `fastestmirror=on` an
 - Add another NIC card in VM machine config and make it a "user" mode.
 ![image](https://user-images.githubusercontent.com/1834890/187652204-b481658b-45ae-4758-8513-bb7b8bb18a2f.png)
 
+### Git store credentials
+https://www.freecodecamp.org/news/how-to-fix-git-always-asking-for-user-credentials/
