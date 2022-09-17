@@ -1,0 +1,97 @@
+#### Old QEMUs refuse to create file groups, here is the command to create disk pools
+
+`virsh pool-create-as --name ISOs --type dir --target /mnt/Falcon/linux/qemu-linux/disks`
+
+# QEMU on Desktop and Remotely on Debian Server
+
+### Server Side
+
+Log on to Debian server and install qemu and utils.
+
+`sudo apt-get install --no-install-recommends qemu-system libvirt-clients libvirt-daemon-system`
+
+and for `qemu-img` to work, install the utils
+
+`sudo apt-get install qemu-utils`
+
+After the installation make sure to add user to libvirtd group
+
+Change /etc/libvirt/qemu.conf to make user as root.
+
+### Client Side
+1. Client should connect to remote without asking credentials, to do so, setup a SSH public-private key authentication. 
+
+Follow this guide: https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-1604
+
+2. Get more things to do with QEMU on server, virt-manager on client
+https://fabianlee.org/2019/02/16/kvm-virt-manager-to-connect-to-a-remote-console-using-qemussh/
+
+### Setup to run both client and server on a single Desktop machine
+`sudo apt install qemu qemu-kvm bridge-utils  virt-manager libvirt-daemon-system libvirt-clients`
+
+After the installation,  
+Make normal `user` a root user by changing `/etc/libvirt/qemu.conf`. Just uncomment line where `user` and `group` assigned as `root`. Finally, **Restart** of computer is required.
+
+# MacOS on QEMU
+
+### Video Tutorial
+https://www.youtube.com/watch?v=SjNGPXEMkCM and the Github repo used in the tutorial https://github.com/kholia/OSX-KVM
+
+Install mac on Legion Y540-i7 processor (exact my laptop config)
+https://www.travelertechie.com/2020/04/installing-macos-catalina-on-legion.html
+
+# QEMU on Windows
+
+### This is the command to create an empty disk
+
+qemu-img create -f qcow2 [name].qcow2 30G
+
+
+### This is the command to boot the system
+qemu-system-x86_64 -hda ubu-hdd.qcow2 -m 1G -net nic,model=virtio -net user -cdrom ubu-server.iso -vga std -boot strict=on
+
+[[Source](https://dev.to/whaleshark271/using-qemu-on-windows-10-home-edition-4062)]
+
+
+### Debian don't know about sudo ###
+
+Run following commands to fix it.
+
+1. Login as root `su -`
+
+2. install sudo `apt install sudo -y`
+
+3. assign yourself to sudo group / or become sudoer `usermod -aG sudo pavan(username)`
+
+4. logout completely and login or restart the machine.
+
+### Forward port from host to guest
+
+[https://serverfault.com/questions/704294/qemu-multiple-port-forwarding](https://serverfault.com/questions/704294/qemu-multiple-port-forwarding)
+
+[https://wiki.qemu.org/Documentation/Networking](https://wiki.qemu.org/Documentation/Networking)
+
+### MySQL server refuse to connect from host, gives _gateway connect error ###
+
+`mysql -u root -e "create user 'root'@'_gateway' identified by '';"`
+
+`mysql -u root -e "grant all privileges on *.* to 'root'@'_gateway' with grant option;"`
+
+`mysql -u root -e "flush privileges;"`
+
+Then to to `/etc/mysql/mysql.conf.d/` and edit the `mysqld.cnf` file, change the `bind-address` from `127.0.0.1` to `0.0.0.0`
+
+### MS SQL Server Cmd tools install problem fix ###
+
+`wget http://archive.ubuntu.com/ubuntu/pool/main/g/glibc/multiarch-support_2.27-3ubuntu1.3_amd64.deb`
+
+`sudo apt-get install ./multiarch-support_2.27-3ubuntu1.3_amd64.deb`
+
+Follow this to install driver
+
+https://docs.microsoft.com/en-us/sql/connect/odbc/linux-mac/installing-the-microsoft-odbc-driver-for-sql-server?view=sql-server-ver15
+
+and then Follow the actual documentation to install SqlCmd
+
+https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-ubuntu?view=sql-server-ver15
+
