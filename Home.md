@@ -2,6 +2,8 @@
 
 [Samba setup](https://github.com/pavangayakwad/scripts/wiki/Samba-setup-to-share-file---folder-with-Windows)
 
+[QEMU Notes](https://github.com/pavangayakwad/scripts/wiki/QEMU-Notes)
+
 [Windows Tips / Disable Windows Defender Forever & Moe](https://github.com/pavangayakwad/scripts/wiki/Windows-Tip-&-Trics)
 
 [Mongo DB User Security Settings and Public Access](https://github.com/pavangayakwad/scripts/wiki/Mongo-DB-User-Security-Settings-and-Public-Access)
