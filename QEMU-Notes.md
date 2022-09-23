@@ -130,3 +130,14 @@ and then Follow the actual documentation to install SqlCmd
 
 https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-ubuntu?view=sql-server-ver15
 
+### QEMU Windows guest accessing Linux host files (No bridge required)
+- Make sure your hosts file looks like this.
+
+```
+127.0.0.1       localhost
+::1             localhost
+127.0.1.1       mars.local      mars
+```
+- Restart computer
+- Add another NIC card in VM machine config and make it a "user" mode.
+![image](https://user-images.githubusercontent.com/1834890/187652204-b481658b-45ae-4758-8513-bb7b8bb18a2f.png)
