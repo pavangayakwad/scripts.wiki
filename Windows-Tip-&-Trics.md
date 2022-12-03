@@ -55,3 +55,8 @@ https://marketplace.visualstudio.com/items?itemName=DominicVonk.auto-toggle-side
 * Type command to get the list of boot entries and their UUIDs `bcdedit /enum firmware`
 * Type this command with suitable UUID entry to delete the EFI entry from boot menu, `{uuid}` can be proper UUID of EFI boot option
 `bcdedit /delete {fc7e5158-4aa4-11ec-84f1-b2e667da4c30}`
+
+
+## When PopOS removes windows boot partition
+The life-save video work when your windows boot EFI boot partition is in another drive and you need to restore it so that pop_os boot menu can pick it up.
+https://www.youtube.com/watch?v=FBVxpPKGmkM
