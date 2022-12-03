@@ -58,5 +58,6 @@ https://marketplace.visualstudio.com/items?itemName=DominicVonk.auto-toggle-side
 
 
 ## When PopOS removes windows boot partition
-The life-save video work when your windows boot EFI boot partition is in another drive and you need to restore it so that pop_os boot menu can pick it up.
+The life-saver video work when, your windows boot EFI boot partition is in another drive and you need to restore it so that pop_os boot menu can pick it up.
+
 https://www.youtube.com/watch?v=FBVxpPKGmkM
