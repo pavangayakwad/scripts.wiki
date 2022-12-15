@@ -99,3 +99,6 @@ Edit `sudo nano /etc/dnf/dnf.conf` and add following lines `fastestmirror=on` an
 
 ### Git store credentials
 https://www.freecodecamp.org/news/how-to-fix-git-always-asking-for-user-credentials/
+
+### Python venv setup
+`sudo apt-get install python3.11-dev python3.11-venv`
