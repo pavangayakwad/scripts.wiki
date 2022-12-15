@@ -102,3 +102,12 @@ https://www.freecodecamp.org/news/how-to-fix-git-always-asking-for-user-credenti
 
 ### Python venv setup
 `sudo apt-get install python3.11-dev python3.11-venv`
+
+## Create the virtual environment
+`python3.11 -m venv <folder_name>`
+
+## Activate venv
+`source <folder_name>/bin/activate`
+
+## upgrade pip as follows: 
+`python3.11 -m pip install <package_name>`
