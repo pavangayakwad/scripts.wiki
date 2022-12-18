@@ -111,3 +111,8 @@ https://www.freecodecamp.org/news/how-to-fix-git-always-asking-for-user-credenti
 
 ## upgrade pip as follows: 
 `python3.11 -m pip install <package_name>`
+
+### Add Linux user account with home folder and bash setting
+`useradd -m -d /home/user -s /usr/bin/bash user`
+
+`passwd user` then enter the password when prompted
