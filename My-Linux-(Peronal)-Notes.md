@@ -116,3 +116,6 @@ https://www.freecodecamp.org/news/how-to-fix-git-always-asking-for-user-credenti
 `useradd -m -d /home/user -s /usr/bin/bash user`
 
 `passwd user` then enter the password when prompted
+
+### Remove Linux user with home folder
+`userdel -r <user_name>`
