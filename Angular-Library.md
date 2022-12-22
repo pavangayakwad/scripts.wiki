@@ -15,7 +15,6 @@ https://medium.com/@tomsu/how-to-build-a-library-for-angular-apps-4f9b38b0ed11
 (Read more here: https://dev.to/sumitparakh/how-to-make-angular-app-watch-for-changes-in-angular-library-and-update-itself-2j79)
 
 
-
 **Also run your application that is consuming this library**
 
 `npm start`
@@ -23,3 +22,7 @@ https://medium.com/@tomsu/how-to-build-a-library-for-angular-apps-4f9b38b0ed11
 
 **UI refresh**
 Whenever you make changes to the library source, you need to refresh `(F5) the browser` of the consuming application.
+
+
+------
+Some useful discussions if needed: https://stackoverflow.com/questions/50775520/how-do-you-debug-an-angular-6-library
