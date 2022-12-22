@@ -6,3 +6,6 @@ https://medium.com/@tomsu/how-to-build-a-library-for-angular-apps-4f9b38b0ed11
 
 ### Also run your application that is consuming this library
 `npm start`
+
+### UI refresh
+Whenever you make changes to the library source, you need to refresh `(F5) the browser` of the consuming application.
