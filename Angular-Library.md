@@ -1,0 +1,8 @@
+### The best and simplest tutorial to create library:
+https://medium.com/@tomsu/how-to-build-a-library-for-angular-apps-4f9b38b0ed11
+
+### Run the library in debug mode
+`ng build <name_of_the_library_project> --watch`
+
+### Also run your application that is consuming this library
+`npm start`
