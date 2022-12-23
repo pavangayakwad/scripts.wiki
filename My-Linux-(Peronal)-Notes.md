@@ -119,3 +119,6 @@ https://www.freecodecamp.org/news/how-to-fix-git-always-asking-for-user-credenti
 
 ### Remove Linux user with home folder
 `userdel -r <user_name>`
+
+### Let user get full control on a folder
+`sudo chown -R <user_name> <folder_absolute_path>`
