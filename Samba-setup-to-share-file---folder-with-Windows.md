@@ -30,6 +30,11 @@
 
 `writable = yes`
 
+**service restart**
+
+[Ubunut] - `sudo systemctl restart smbd`
+
+[Fedora] - `sudo systemctl restart smb`
 
 # QEMU (LINUX HOST & GUEST) File share
 
