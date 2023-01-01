@@ -11,7 +11,7 @@ Open `/etc/libvirt/qemu.conf` and uncomment / change below lines from -> to
 
 `#group = "root"` ==> `group = "root"`
 
-Fedora does additional shit thing and do the following to clean the fix
+Fedora does additional shit thing and do the following to fix
 
 `security_driver = "none"`
 
