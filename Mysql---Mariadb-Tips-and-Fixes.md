@@ -13,6 +13,11 @@ sudo apt-get remove dbconfig-mysql
 More detailed steps: https://www.digitalocean.com/community/tutorials/how-to-reset-your-mysql-or-mariadb-root-password
 
 ```
-ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'new-password';
+ALTER USER 'root'@'localhost' IDENTIFIED BY 'new_password';
+
 flush privileges;
 ```
+
+For older versions:
+
+`ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'new-password';`
