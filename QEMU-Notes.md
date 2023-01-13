@@ -31,6 +31,10 @@ To check status of qemu after restart
 
 `sudo apt install spice-vdagent`
 
+### virt-io latest drivers
+
+`https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/`
+
 ### cockpit to manage VMs (THE BEST)
 https://dausruddin.com/how-to-enable-clipboard-and-folder-sharing-in-qemu-kvm-on-windows-guest/
 
