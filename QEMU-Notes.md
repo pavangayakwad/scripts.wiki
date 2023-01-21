@@ -149,3 +149,14 @@ https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-ubuntu?vie
 - Restart computer
 - Add another NIC card in VM machine config and make it a "user" mode.
 ![image](https://user-images.githubusercontent.com/1834890/187652204-b481658b-45ae-4758-8513-bb7b8bb18a2f.png)
+
+
+### Windows 11 on QEMU
+Step 1:
+![image](https://user-images.githubusercontent.com/1834890/213880249-328cb222-3175-4fdd-88be-2c86dea76ac2.png)
+
+Step 2:
+![image](https://user-images.githubusercontent.com/1834890/213880270-15c08bf6-786e-4480-8f6c-eebb1351419e.png)
+
+
+
