@@ -61,3 +61,12 @@ https://marketplace.visualstudio.com/items?itemName=DominicVonk.auto-toggle-side
 The life-saver video work when, your windows boot EFI boot partition is in another drive and you need to restore it so that pop_os boot menu can pick it up.
 
 https://www.youtube.com/watch?v=FBVxpPKGmkM
+
+
+## SQL Server 2022 on Windows Troubleshooting
+
+Why 2022 act like a shit and how to tweak Registry to clean it up
+https://learn.microsoft.com/en-us/troubleshoot/sql/database-engine/database-file-operations/troubleshoot-os-4kb-disk-sector-size?WT.mc_id=DP-MVP-5440
+
+To start the service using -T1800 flag
+https://www.red-gate.com/simple-talk/databases/sql-server/learn/how-to-enable-sql-server-trace-flags/
