@@ -161,5 +161,16 @@ Step 1:
 Step 2:
 ![image](https://user-images.githubusercontent.com/1834890/213880270-15c08bf6-786e-4480-8f6c-eebb1351419e.png)
 
+# QEMU network card setting
+Get list of all QEMU networks
+`sudo virsh net-list --all`
+
+Start the 'default' QEMU network 
+`sudo virsh net-start default`
+
+Enable network QEMU autostart
+`sudo virsh net-autostart default`
+
+
 
 
