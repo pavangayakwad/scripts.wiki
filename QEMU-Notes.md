@@ -171,6 +171,10 @@ Start the 'default' QEMU network
 Enable network QEMU autostart
 `sudo virsh net-autostart default`
 
+# openSUSE asking for root password everytime
 
+`sudo usermod -a -G libvirt $(whoami)`
+
+`sudo usermod -a -G kvm $(whoami)`
 
 
