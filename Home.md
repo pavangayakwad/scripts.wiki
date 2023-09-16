@@ -13,3 +13,5 @@
 [React App Docker hosting](https://github.com/pavangayakwad/scripts/wiki/React-App-Docker-hosting)
 
 [OpenSSH on Windows : Restrict user by a folder](https://github.com/pavangayakwad/scripts/wiki/Open-SSH-on-Windows---Restrict-user-with-a-particular-directory)
+
+[macOS Tips] (https://github.com/pavangayakwad/scripts/wiki/macOS-Shortcuts)
