@@ -138,6 +138,23 @@ and then Follow the actual documentation to install SqlCmd
 
 https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-ubuntu?view=sql-server-ver15
 
+### Virtiofs to access file system on Host by Windows Guest
+
+(More info can be found here: https://libvirt.org/kbase/virtiofs.html)
+
+Ensure Enable Shared memory is ticked
+![image](https://github.com/pavangayakwad/scripts/assets/1834890/d28a13b8-bf26-4fee-a5c9-7d27c5ff6de8)
+
+Add and Configure Filesystem setting as shown
+![image](https://github.com/pavangayakwad/scripts/assets/1834890/307e67e7-fca7-492d-b4a3-4b2ebc45d678)
+
+### On Window Guest, do the following:
+Download latest WinFSP from there: https://github.com/winfsp/winfsp/releases and install Core module from it, after the successful installation VirtIO-FS windows service should appear in Windows services and change it to auto-start.
+
+Once the windows is started, drives should start appearing.
+
+
+
 ### QEMU Windows guest accessing Linux host files (No bridge required)
 - Make sure your hosts file looks like this.
 
