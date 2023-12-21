@@ -122,3 +122,12 @@ https://www.freecodecamp.org/news/how-to-fix-git-always-asking-for-user-credenti
 
 ### Let user get full control on a folder
 `sudo chown -R <user_name> <folder_absolute_path>`
+
+### tmux for CLI background jobs
+`$ tmux`
+ 
+then `run the command you want`, ideally, `CTRL+B and D` should unlink you, but sometimes this doesn't work so feel free to close the terminal, no worries
+
+`tmux ls` - lists all running background jobs
+
+`tmux attach-session -t <session_name>` - gets back the running job.
