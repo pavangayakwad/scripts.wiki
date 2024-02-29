@@ -1,1 +1,1 @@
-com.pixat.app://
+[com.pixat.app://participate_into_competition?competitionId=54](com.pixat.app://participate_into_competition?competitionId=54)
