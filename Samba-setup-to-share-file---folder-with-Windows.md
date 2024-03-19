@@ -19,7 +19,7 @@
    available = yes
    valid users = <user_name>
    read only = no
-   browsable = yes
+   browseable = yes
    public = yes
    writable = yes
 ```
