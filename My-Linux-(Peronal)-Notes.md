@@ -1,3 +1,11 @@
+### CUPS allow all
+
+```
+sudo cupsctl --remote-any
+
+sudo /etc/init.d/cups restart
+```
+
 ### Application switcher to show all windows
 `gsettings set org.gnome.shell.window-switcher current-workspace-only false`
 
