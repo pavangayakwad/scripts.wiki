@@ -1,5 +1,10 @@
-### CUPS allow all
+### Boot system in GUI/Console (Debian)
+To switch from GUI to CLI: `systemctl set-default multi-user.target`
 
+To switch from CLI to GUI: `systemctl set-default graphical.target`
+
+
+### CUPS allow all
 ```
 sudo cupsctl --remote-any
 
