@@ -17,6 +17,13 @@ sudo cupsctl --remote-any
 sudo /etc/init.d/cups restart
 ```
 
+### Nomachine RDP
+`https://www.nomachine.com/` download freeware and use it.
+
+To disable the nomachine service on linux
+
+`sudo systemctl stop nxserver`
+
 ### Application switcher to show all windows
 `gsettings set org.gnome.shell.window-switcher current-workspace-only false`
 
