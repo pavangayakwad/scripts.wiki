@@ -3,6 +3,12 @@ To switch from GUI to CLI: `systemctl set-default multi-user.target`
 
 To switch from CLI to GUI: `systemctl set-default graphical.target`
 
+When set to GUI to CLI and want to turn-off monitor when idle do the following with GRUB
+1. Open `/etc/defaults/grub` 
+2. Look for `GRUB_CMDLINE_LINUX=""` 
+3. Add the following to turn-off monitor after 30 seconds `consoleblank=seconds`.
+4. Commit the change `sudo update-grub`
+5. Reboot
 
 ### CUPS allow all
 ```
