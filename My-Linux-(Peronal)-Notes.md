@@ -3,7 +3,7 @@ To switch from GUI to CLI: `systemctl set-default multi-user.target`
 
 To switch from CLI to GUI: `systemctl set-default graphical.target`
 
-### Never let Linux machine to sleep
+### Never let Linux machine sleep
 `sudo systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target`
 
 check status `sudo systemctl status sleep.target suspend.target hibernate.target hybrid-sleep.target`
