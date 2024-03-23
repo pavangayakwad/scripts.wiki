@@ -12,6 +12,10 @@ To switch from CLI to GUI: `systemctl set-default graphical.target`
 
 ### CUPS allow all
 ```
+sudo nano /etc/cups/cupsd.conf --> check for open for all IPs in Listen section (line 8 or 7 or 10)
+
+sudo usermod -a -G lpadmin <user_name>
+
 sudo cupsctl --remote-any
 
 sudo /etc/init.d/cups restart
