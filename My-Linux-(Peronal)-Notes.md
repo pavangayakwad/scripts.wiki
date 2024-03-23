@@ -35,7 +35,7 @@ To disable the nomachine service on linux
 ### Add NTFS to fstab for automount
 Open `/etc/fstab` for edit, put following entry 
 
-`UUID=<4E463ABxxxx> /mnt/movies  ntfs nls-utf8,umask-0222,uid-1000,gid-1000,ro 0 0` and save it.
+`UUID=<4E463ABxxxx> /mnt/movies  ntfs nls-utf8,umask-0222,uid-1000,gid-1000,rw 0 0` and save it.
 
 Install 3rd generation ntfs driver `sudo apt-get install ntfs-3g`
 
