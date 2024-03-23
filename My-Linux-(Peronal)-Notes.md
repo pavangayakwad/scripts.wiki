@@ -17,6 +17,10 @@ sudo cupsctl --remote-any
 sudo /etc/init.d/cups restart
 ```
 
+and on Debian install this to get EPSON L210 printer driver
+
+`apt install rinter-driver-gutenprint`
+
 ### Nomachine RDP
 `https://www.nomachine.com/` download freeware and use it.
 
