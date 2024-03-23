@@ -6,7 +6,9 @@ To switch from CLI to GUI: `systemctl set-default graphical.target`
 ### Never let Linux machine sleep
 `sudo systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target`
 
-check status `sudo systemctl status sleep.target suspend.target hibernate.target hybrid-sleep.target`
+check status 
+
+`sudo systemctl status sleep.target suspend.target hibernate.target hybrid-sleep.target`
 
 #### When set to GUI to CLI and want to turn-off monitor when idle do the following with GRUB
 1. Open `/etc/defaults/grub` 
