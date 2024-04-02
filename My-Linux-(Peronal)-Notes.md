@@ -10,6 +10,10 @@ check status
 
 `sudo systemctl status sleep.target suspend.target hibernate.target hybrid-sleep.target`
 
+### Wifi disable power off on idle
+
+`sudo iw dev wlp2s0 set power_save off`
+
 #### When set to GUI to CLI and want to turn-off monitor when idle do the following with GRUB
 1. Open `/etc/defaults/grub` 
 2. Look for `GRUB_CMDLINE_LINUX=""` 
