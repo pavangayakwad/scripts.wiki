@@ -3,16 +3,37 @@ To switch from GUI to CLI: `systemctl set-default multi-user.target`
 
 To switch from CLI to GUI: `systemctl set-default graphical.target`
 
-### Never let Linux machine sleep
+# Never let Linux machine sleep
 `sudo systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target`
 
 check status 
 
 `sudo systemctl status sleep.target suspend.target hibernate.target hybrid-sleep.target`
 
+Prevent Hard Drive Suspension: To ensure that the hard drive doesn't spin down, you might need to adjust the settings in the `/etc/hdparm.conf` file. If the file doesn't exist, you can create it.
+
+Add the following line to `/etc/hdparm.conf`: Replace `/dev/sda` with the appropriate device for your hard drive if it's different.
+
+```
+/dev/sda {
+    spindown_time = 0
+}
+```
+Make Changes Permanent: After making these changes, you'll want to ensure they persist across reboots.
+
+For systemd changes:
+```
+sudo systemctl daemon-reload
+sudo systemctl restart systemd-logind.service
+```
+
 ### Wifi disable power off on idle
 
+You have to run below command **whenever you start the computer**, so ensure to run it on every startup.
+
 `sudo iw dev wlp2s0 set power_save off`
+
+
 
 #### When set to GUI to CLI and want to turn-off monitor when idle do the following with GRUB
 1. Open `/etc/defaults/grub` 
