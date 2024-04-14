@@ -18,7 +18,8 @@ check status
 1. Open `/etc/defaults/grub` 
 2. Look for `GRUB_CMDLINE_LINUX=""` 
 3. Add the following to turn-off monitor after x seconds `consoleblank=seconds`.
-4. Commit the change `sudo update-grub`
+4. Commit the change `sudo update-grub`, if it is opneSUSE then `sudo grub2-mkconfig -o /boot/grub2/grub.cfg
+`
 5. Reboot
 
 ### CUPS allow all
