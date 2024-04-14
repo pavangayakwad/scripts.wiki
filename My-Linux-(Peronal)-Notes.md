@@ -36,6 +36,12 @@ and on Debian install this to get EPSON L210 printer driver
 
 `apt install printer-driver-gutenprint`
 
+This is important if you are on opneSUSE, because nobody talk about it. you need to update firewall to allow LAN access 
+
+`firewall-cmd --permanent --add-port=631/tcp`
+
+`firewall-cmd --reload`
+
 ### Nomachine RDP
 `https://www.nomachine.com/` download freeware and use it.
 
