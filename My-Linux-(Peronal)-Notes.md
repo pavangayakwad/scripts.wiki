@@ -43,6 +43,13 @@ This is important if you are on opneSUSE, because nobody talk about it. you need
 
 `firewall-cmd --reload`
 
+If you encounter Forbidden for administrative activities, Do the following:
+
+* Open the file `/etc/cups/cups-files.conf`.
+* Find the group name at the line containing `SystemGroup`.
+* Add yourself to that group (command above) and apply it (reboot for example).
+* After all this `sudo systemctl restart cups`
+
 ### Nomachine RDP
 `https://www.nomachine.com/` download freeware and use it.
 
