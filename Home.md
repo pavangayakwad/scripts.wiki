@@ -1,3 +1,5 @@
+[Awesome Software Sets](https://github.com/awesome-selfhosted/)
+
 [The Bests for Linux](https://github.com/pavangayakwad/scripts/blob/master/linux-good-stuffs.md) 
 
 [Samba setup](https://github.com/pavangayakwad/scripts/wiki/Samba-setup-to-share-file---folder-with-Windows)
