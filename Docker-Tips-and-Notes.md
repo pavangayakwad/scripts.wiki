@@ -15,3 +15,7 @@
 Export to file: `docker save [image_name] > image.tar`
 
 Import image from file: `docker load -i image.tar`
+
+## Add container to a docker network
+
+`docker network connect [networ_name] [container_name]`
