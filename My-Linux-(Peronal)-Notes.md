@@ -224,3 +224,14 @@ then `run the command you want`, ideally, `CTRL+B and D` should unlink you, but 
 `tmux ls` - lists all running background jobs
 
 `tmux attach-session -t <session_name>` - gets back the running job.
+
+### Aliasing
+
+`sudo nano ~/.bashrc`
+
+and then add below items to the bottom of the file
+
+```
+alias python=/usr/bin/python3.11
+alias ls='/usr/bin/ls -halp --color=auto'
+```
