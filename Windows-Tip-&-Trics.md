@@ -16,6 +16,11 @@ For disabling Windows notification about inactivity of Defender
 
 **C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.2007.8-0\ConfigSecurityPolicy.exe**
 
+Windows 11 23H2 and onwards
+
+![image](https://github.com/pavangayakwad/scripts/assets/1834890/f0bbf16c-eb6b-40a7-8f06-302718854402)
+
+
 That's it!
 
 
