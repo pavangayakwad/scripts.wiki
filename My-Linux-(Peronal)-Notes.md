@@ -235,3 +235,9 @@ and then add below items to the bottom of the file
 alias python=/usr/bin/python3.11
 alias ls='/usr/bin/ls -halp --color=auto'
 ```
+
+### OpenSUSE performance power setting
+
+`cpupower frequency-set -g performance` - set power mode from `powersave` to `performance`
+
+`cpupower frequency-info` - to understand existing power settings and more.
