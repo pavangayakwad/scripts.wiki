@@ -20,6 +20,10 @@ For disabling Windows notification about inactivity of Defender
 
 Windows 11 23H2 and onwards
 
+MpDefenderCoreService.exe
+NisSrv.exe
+
+
 ![image](https://github.com/pavangayakwad/scripts/assets/1834890/f0bbf16c-eb6b-40a7-8f06-302718854402)
 
 
