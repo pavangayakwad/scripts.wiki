@@ -1,5 +1,7 @@
 [Awesome Software Sets](https://github.com/awesome-selfhosted/)
 
+[Torrents Trackers List](https://github.com/ngosang/trackerslist?tab=readme-ov-file)
+
 [The Bests for Linux](https://github.com/pavangayakwad/scripts/blob/master/linux-good-stuffs.md) 
 
 [My Linux Notes](https://github.com/pavangayakwad/scripts/wiki/My-Linux-(Peronal)-Notes)
