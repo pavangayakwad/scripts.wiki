@@ -35,6 +35,11 @@ That's it!
 
 `netstat -ano | find "8080"`
 
+## Kill the blocking process
+
+`taskkill /F /PID <PID>`
+
+
 ## Rest port blocking and get your work done
 
 `net stop winnat`
