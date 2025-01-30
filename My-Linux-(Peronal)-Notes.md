@@ -241,3 +241,16 @@ alias ls='/usr/bin/ls -halp --color=auto'
 `cpupower frequency-set -g performance` - set power mode from `powersave` to `performance`
 
 `cpupower frequency-info` - to understand existing power settings and more.
+
+
+### Installing Cockpit on linux machine
+
+```
+sudo zypper install cockpit
+sudo systemctl enable --now cockpit
+
+If needed, open the firewall to the cockpit service:
+
+sudo firewall-cmd --permanent --zone=public --add-service=cockpit
+sudo firewall-cmd --reload
+```
