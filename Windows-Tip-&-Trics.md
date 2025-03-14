@@ -18,6 +18,8 @@ For disabling Windows notification about inactivity of Defender
 
 **C:\Program Files\Windows Defender Advanced Threat Protection\MsSense.exe**
 
+**C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.25010.11-0\MpDefenderCoreService.exe**
+
 Windows 11 23H2 and onwards
 
 MpDefenderCoreService.exe
