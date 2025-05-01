@@ -13,4 +13,4 @@ nvidia-smi
 
 
 ### ChatGPT like UI for interacting models on local machine
-https://openwebui.com/
+[https://github.com/open-webui/open-webui](https://github.com/open-webui/open-webui)
