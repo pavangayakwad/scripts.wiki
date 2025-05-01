@@ -10,3 +10,7 @@ OLLAMA_NUM_GPU_LAYERS - when running ollama tries to offload as much work as pos
 ollama serve 
 
 nvidia-smi 
+
+
+### ChatGPT like UI for interacting models on local machine
+https://openwebui.com/
