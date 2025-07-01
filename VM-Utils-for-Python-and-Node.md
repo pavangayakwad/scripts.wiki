@@ -20,7 +20,7 @@ Install required nodejs or npm packages using volta
 `volta list` 
 
 
-# UV for python VM
+# uv for python VM
 Install UV : https://docs.astral.sh/uv/#installation
 
 ### Per project folder setup
