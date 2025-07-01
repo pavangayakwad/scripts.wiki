@@ -24,11 +24,11 @@ Install required nodejs or npm packages using volta
 Install UV : https://docs.astral.sh/uv/#installation
 
 ### Per project folder setup
-`uv init` --> this created 2 files as follows
+`uv init` --> this creates 2 files as follows
 * `pyproject.toml`, update dependencies version by copy pasting deps from requirements.txt (ofcourse in json friendly format)
 * `.python-version` just mention the python version needed like 3.12 or 3.13
 
-then just run or whatever suits your need. uv create venv and runs the app
+`uv run` will do wonders! or whatever suits your need. uv creates venv for you and runs the app
 
 `uv run waitress-serve --list=0.0.0.0:5000 server:app` 
 
