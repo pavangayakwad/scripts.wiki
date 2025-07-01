@@ -4,6 +4,7 @@ Install volta on your machine: [https://docs.volta.sh/guide/getting-started](htt
 
 For windows, ensure to delete the node JS path from system variables: `C:\Program Files\nodejs\`, volta will automatically include `C:\Program Files\Volta\` during the installation.
 
+### Get all required nodejs version
 Install required nodejs or npm packages using volta 
 `volta install node@12.22.12 npm@6.14.16`
 
@@ -17,3 +18,17 @@ Install required nodejs or npm packages using volta
 
 ### Check volta installed nodejs packs
 `volta list` 
+
+
+# UV for python VM
+Install UV : https://docs.astral.sh/uv/#installation
+
+### Per project folder setup
+`uv init` --> this created 2 files as follows
+* `pyproject.toml`, update dependencies version by copy pasting deps from requirements.txt (ofcourse in json friendly format)
+* `.python-version` just mention the python version needed like 3.12 or 3.13
+
+then just run or whatever suits your need. uv create venv and runs the app
+`uv run waitress-serve --list=0.0.0.0:5000 server:app` 
+
+
