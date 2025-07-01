@@ -29,6 +29,7 @@ Install UV : https://docs.astral.sh/uv/#installation
 * `.python-version` just mention the python version needed like 3.12 or 3.13
 
 then just run or whatever suits your need. uv create venv and runs the app
+
 `uv run waitress-serve --list=0.0.0.0:5000 server:app` 
 
 
