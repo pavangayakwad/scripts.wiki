@@ -110,3 +110,6 @@ https://learn.microsoft.com/en-us/troubleshoot/sql/database-engine/database-file
 
 To start the service using -T1800 flag
 https://www.red-gate.com/simple-talk/databases/sql-server/learn/how-to-enable-sql-server-trace-flags/
+
+# Nushel is must
+https://www.nushell.sh/
