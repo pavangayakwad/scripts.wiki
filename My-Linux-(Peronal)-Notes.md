@@ -44,19 +44,42 @@ You have to run below command **whenever you start the computer**, so ensure to 
 5. Reboot
 
 ### CUPS allow all
+`sudo usermod -a -G lpadmin <user_name>`
+
+Edit CUPS config
+
+`sudo nano /etc/cups/cupsd.conf`
+
+List on All interfaces
+Find: `Listen localhost:631` and change to `Port 631`
+Change followings too
 ```
-sudo nano /etc/cups/cupsd.conf --> check for open for all IPs in Listen section (line 8 or 7 or 10)
+<Location />
+  Order allow,deny
+  Allow @LOCAL
+</Location>
 
-sudo usermod -a -G lpadmin <user_name>
+<Location /admin>
+  Order allow,deny
+  Allow @LOCAL
+</Location>
 
-sudo cupsctl --remote-any
+<Location /admin/conf>
+  AuthType Default
+  Require user @SYSTEM
+  Order allow,deny
+  Allow @LOCAL
+</Location>
 
-sudo /etc/init.d/cups restart
 ```
 
 and on Debian install this to get EPSON L210 printer driver
 
 `apt install printer-driver-gutenprint`
+
+`sudo systemctl restart cups`
+
+`sudo systemctl enable cups`
 
 This is important if you are on opneSUSE, because nobody talk about it. you need to update firewall to allow LAN access 
 
