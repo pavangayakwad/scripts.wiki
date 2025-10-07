@@ -1,3 +1,6 @@
+### Rustdesk Setup on Linux
+https://www.linkedin.com/pulse/building-your-own-remote-desktop-solution-rustdesk-cloud-montinaro-bv94f/
+
 ### Boot system in GUI/Console (Debian)
 To switch from GUI to CLI: `systemctl set-default multi-user.target`
 
