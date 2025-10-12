@@ -175,6 +175,21 @@ https://github.com/virtio-win/virtio-win-pkg-scripts/blob/master/README.md
 Step 1:
 ![image](https://user-images.githubusercontent.com/1834890/213880249-328cb222-3175-4fdd-88be-2c86dea76ac2.png)
 
+If the above option did not appear do the following:
+
+Ubuntu/Debian-based systems:
+```
+sudo apt update
+sudo apt install ovmf
+```
+
+On Fedora/openSUSE:
+```
+sudo dnf install edk2-ovmf
+# or for openSUSE
+sudo zypper install ovmf
+```
+
 Step 2:
 ![image](https://user-images.githubusercontent.com/1834890/213880270-15c08bf6-786e-4480-8f6c-eebb1351419e.png)
 
