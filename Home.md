@@ -1,5 +1,3 @@
-[Linus Personal Notes](https://github.com/pavangayakwad/scripts/wiki/My-Linux-(Peronal)-Notes)
-
 [My Linux Notes](https://github.com/pavangayakwad/scripts/wiki/My-Linux-(Peronal)-Notes)
 
 [The Bests for Linux](https://github.com/pavangayakwad/scripts/blob/master/linux-good-stuffs.md) 
