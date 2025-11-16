@@ -280,3 +280,21 @@ If needed, open the firewall to the cockpit service:
 sudo firewall-cmd --permanent --zone=public --add-service=cockpit
 sudo firewall-cmd --reload
 ```
+
+### Analyze boot problems
+Run the command to know the reason
+`systemd-analyze blame`
+
+##### Ubuntu server disable these two for faster boot
+This is the most useless service to fetch news! disable it.
+```
+sudo systemctl disable --now motd-news.service motd-news.timer
+sudo systemctl stop motd-news.service motd-news.timer
+
+```
+This waits for network to be available.. so not required, 
+```
+sudo systemctl disable systemd-networkd-wait-online.service
+sudo systemctl mask systemd-networkd-wait-online.service
+
+```
