@@ -113,3 +113,7 @@ https://www.red-gate.com/simple-talk/databases/sql-server/learn/how-to-enable-sq
 
 # Nushel is must
 https://www.nushell.sh/
+
+# VSCode stop Chat window loading
+put this in settings section JSON
+`"workbench.secondarySideBar.defaultVisibility": "hidden"`
