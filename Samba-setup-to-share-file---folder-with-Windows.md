@@ -46,6 +46,12 @@ Open powershell in admin mode and run this command
 
 `Set-SmbClientConfiguration -EnableMultichannel $true`
 
+Open regedit.exe in admin mode
+
+go to `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters` and created `DWORD (32 bit)` key with value 0
+
+Restart windows
+
 **service restart**
 
 [Ubunut] - `sudo systemctl restart smbd`
