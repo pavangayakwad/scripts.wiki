@@ -10,8 +10,24 @@
 
 `sudo nano /etc/samba/smb.conf`
 
+Add this on [global] section
+```
+[global]
 
-**Add as show in the bottom of the smb.conf file**
+   server min protocol = SMB3
+   server max protocol = SMB3_11
+   socket options = TCP_NODELAY SO_RCVBUF=1048576 SO_SNDBUF=1048576
+   read raw = yes
+   write raw = yes
+   min receivefile size = 64K
+   use sendfile = yes
+   aio read size = 64K
+   aio write size = 64K
+   getwd cache = yes
+
+```
+
+Add your folder shares
 
 ```
 [<share_name>]
@@ -23,6 +39,12 @@
    public = yes
    writable = yes
 ```
+
+**Windows side**
+
+Open powershell in admin mode and run this command
+
+`Set-SmbClientConfiguration -EnableMultichannel $true`
 
 **service restart**
 
