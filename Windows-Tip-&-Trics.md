@@ -128,3 +128,7 @@ https://www.nushell.sh/
 # VSCode stop Chat window loading
 put this in settings section JSON
 `"workbench.secondarySideBar.defaultVisibility": "hidden"`
+
+
+# Create system links and make OS feel the folder is there! [Need admin access]
+mklink /D "C:\Users\pavan\AppData\Local\Packages\Claude_pzs8sxrjxfjjc" "D:\ClaudeData"
